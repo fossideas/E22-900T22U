@@ -104,6 +104,11 @@ python e22_config.py -p COM5 set --channel 30 --temporary
 
 EBYTE E22-230/400/900T22U Product Specification (Chengdu Ebyte Electronic Technology Co., Ltd.), v1.1.
 
+## Related projects
+
+https://github.com/fossideas/LoRa_file_transfer_Android_eByte_e22_USB  
+https://github.com/mik3y/usb-serial-for-android  
+
 ## Contact
 
 Send feedback, questions and suggestions to fossideasdev@gmail.com
